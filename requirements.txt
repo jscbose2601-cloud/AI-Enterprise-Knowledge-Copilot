@@ -2,3 +2,4 @@ streamlit
 pypdf
 ollama
 chromadb
+fastembed
